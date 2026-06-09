@@ -1,0 +1,17 @@
+
+"""
+Description: Unpack a tuple into three variables and print each variable separately.
+This exercise teaches you how tuple unpacking works and is commonly used in data assignment.
+Input: t = (1, 2, 3)
+Output: 1
+2
+3
+"""
+#Create a tuple
+t = (1, 2, 3)
+#Unpack the tuple
+a, b, c = t
+#Print each variable
+print(a)
+print(b)
+print(c)
